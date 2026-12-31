@@ -1,10 +1,10 @@
 {
   "morning": "2026-12-27",
   "manual": "2026-09-21",
-  "evening": "2026-12-30",
+  "evening": "2026-12-31",
   "evening_target": {
-    "date": "2026-12-30",
-    "minute": 1052
+    "date": "2026-12-31",
+    "minute": 844
   },
   "morning_target": {
     "date": "2026-12-27",
