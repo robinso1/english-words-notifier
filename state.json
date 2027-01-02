@@ -3,8 +3,8 @@
   "manual": "2026-09-21",
   "evening": "2027-01-01",
   "evening_target": {
-    "date": "2027-01-01",
-    "minute": 1011
+    "date": "2027-01-02",
+    "minute": 990
   },
   "morning_target": {
     "date": "2026-12-27",
